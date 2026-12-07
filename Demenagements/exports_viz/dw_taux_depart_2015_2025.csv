@@ -1,12 +1,12 @@
-annee,Suisse,Commune urbaine d'une agglomération moyenne,Commune périurbaine,Commune rurale,Commune urbaine d’une grande agglomération,Commune urbaine d’une petite ou hors agglomération
-2015,9.8,10.5,9,8.2,10.8,10
-2016,10,10.6,9.1,8.3,11.1,10.2
-2017,10.1,10.8,9.2,8.4,11,10.4
-2018,10.3,11,9.4,8.5,11.3,10.6
-2019,10.3,11,9.4,8.6,11.2,10.5
-2020,10.3,11.1,9.4,8.6,11.2,10.7
-2021,10.1,10.9,8.9,8.1,11.3,10.3
-2022,9.5,10.1,8.5,7.8,10.5,9.5
-2023,9.3,9.8,8.3,7.8,10.4,9.3
-2024,9.3,9.7,8.3,7.6,10.3,9.3
-2025,9.1,9.6,8.2,7.5,10.1,9.1
+annee,Suisse,Commune urbaine d’une grande agglomération,Commune urbaine d'une agglomération moyenne,Commune urbaine d’une petite ou hors agglomération,Commune périurbaine,Commune rurale
+2015,9.8,10.8,10.5,10,9,8.2
+2016,10,11.1,10.6,10.2,9.1,8.3
+2017,10.1,11,10.8,10.4,9.2,8.4
+2018,10.3,11.3,11,10.6,9.4,8.5
+2019,10.3,11.2,11,10.5,9.4,8.6
+2020,10.3,11.2,11.1,10.7,9.4,8.6
+2021,10.1,11.3,10.9,10.3,8.9,8.1
+2022,9.5,10.5,10.1,9.5,8.5,7.8
+2023,9.3,10.4,9.8,9.3,8.3,7.8
+2024,9.3,10.3,9.7,9.3,8.3,7.6
+2025,9.1,10.1,9.6,9.1,8.2,7.5
